@@ -1,0 +1,211 @@
+import { Student, Visit, Medicine, MedicineRequest, EmergencyCase } from '@/types'
+
+export const mockStudents: Student[] = [
+  {
+    id: '20230383',
+    name: 'Jashen Loberanes',
+    studentId: '20230383',
+    yearSection: 'BSIT 3C',
+    gender: 'Male',
+    dateOfBirth: '1995-10-24',
+    email: 'jashen.l@email.com',
+    phoneNumber: '+63 912 345 6789',
+    bloodType: 'O+ Positive',
+    nationality: 'Filipino',
+    address: 'Cebu City',
+  },
+  {
+    id: '20230384',
+    name: 'Ryan Christian Daro',
+    studentId: '20230384',
+    yearSection: 'BSIT 3C',
+    gender: 'Male',
+    dateOfBirth: '1996-05-15',
+    email: 'ryan.d@email.com',
+    phoneNumber: '+63 912 345 6790',
+    bloodType: 'A+ Positive',
+    nationality: 'Filipino',
+    address: 'Cebu City',
+  },
+  {
+    id: '20230385',
+    name: 'Maria Santos',
+    studentId: '20230385',
+    yearSection: 'BSIT 3C',
+    gender: 'Female',
+    dateOfBirth: '1996-08-20',
+    email: 'maria.s@email.com',
+    phoneNumber: '+63 912 345 6791',
+    bloodType: 'B+ Positive',
+    nationality: 'Filipino',
+    address: 'Cebu City',
+  },
+  {
+    id: '20230386',
+    name: 'John Carlo Abyss',
+    studentId: '20230386',
+    yearSection: 'BSIT 3C',
+    gender: 'Male',
+    dateOfBirth: '1996-03-10',
+    email: 'john.a@email.com',
+    phoneNumber: '+63 912 345 6792',
+    bloodType: 'O- Negative',
+    nationality: 'Filipino',
+    address: 'Cebu City',
+  },
+]
+
+export const mockVisits: Visit[] = [
+  {
+    id: '1',
+    studentId: '20230383',
+    studentName: 'Jashen Loberanes',
+    date: '2026-02-23',
+    impression: 'Fever',
+    medication: 'Buscopan',
+    courseYrSec: 'BSIT 3C',
+  },
+  {
+    id: '2',
+    studentId: '20230384',
+    studentName: 'Ryan Christian Daro',
+    date: '2025-02-24',
+    impression: 'Fever',
+    medication: 'Paracetamol',
+    courseYrSec: 'BSIT 3C',
+  },
+  {
+    id: '3',
+    studentId: '20230385',
+    studentName: 'Maria Santos',
+    date: '2026-02-24',
+    impression: 'Diarrhea',
+    medication: 'Ioperamide',
+    courseYrSec: 'BSIT 3C',
+  },
+  {
+    id: '4',
+    studentId: '20230386',
+    studentName: 'John Carlo Abyss',
+    date: '2026-02-24',
+    impression: 'Fever',
+    medication: 'Paracetamol',
+    courseYrSec: 'BSIT 3C',
+  },
+]
+
+export const mockMedicines: Medicine[] = [
+  {
+    id: '1',
+    name: 'Paracetamol',
+    strength: '200mg',
+    stockUnit: 'Tablet',
+    category: 'Analgesic',
+    expiryDate: '10/09/2028',
+    amount: 100,
+  },
+  {
+    id: '2',
+    name: 'Amoxicillin',
+    strength: '500mg',
+    stockUnit: 'Tablet',
+    category: 'Antibiotic',
+    expiryDate: '05/12/2027',
+    amount: 50,
+  },
+  {
+    id: '3',
+    name: 'Ibuprofen',
+    strength: '400mg',
+    stockUnit: 'Tablet',
+    category: 'Anti-inflammatory',
+    expiryDate: '15/06/2028',
+    amount: 75,
+  },
+  {
+    id: '4',
+    name: 'Cough Syrup',
+    strength: '100ml',
+    stockUnit: 'Syrup',
+    category: 'Respiratory',
+    expiryDate: '20/03/2027',
+    amount: 30,
+  },
+]
+
+export const mockMedicineRequests: MedicineRequest[] = [
+  {
+    id: 'REQ-9428',
+    studentId: '20230383',
+    studentName: 'Jashen Loberanes',
+    reasonForRequest: 'For fever treatment',
+    priorityLevel: 'Medium',
+    medicineDetails: 'Amoxicillin 500mg',
+    status: 'Pending',
+    dateRequested: '25 Mar 2026',
+  },
+  {
+    id: 'REQ-9412',
+    studentId: '20230384',
+    studentName: 'Ryan Christian Daro',
+    reasonForRequest: 'For pain management',
+    priorityLevel: 'Low',
+    medicineDetails: 'Paracetamol 200mg',
+    status: 'Ready for Pickup',
+    dateRequested: '24 Mar 2026',
+  },
+  {
+    id: 'REQ-9390',
+    studentId: '20230385',
+    studentName: 'Maria Santos',
+    reasonForRequest: 'For diabetic management',
+    priorityLevel: 'High',
+    medicineDetails: 'Insulin Glargine',
+    status: 'Approved',
+    dateRequested: '22 Mar 2026',
+  },
+]
+
+export const mockEmergencyCases: EmergencyCase[] = [
+  {
+    id: '1',
+    patientName: 'Argie Antipalla',
+    incidentType: 'Medication',
+    dateTime: '12 Oct 2025 - 09:45 AM',
+    location: 'BUILDING 401',
+    status: 'Active',
+  },
+  {
+    id: '2',
+    patientName: 'Argie Antipalla',
+    incidentType: 'Medication',
+    dateTime: '12 Oct 2025 - 08:30 AM',
+    location: 'BUILDING 401',
+    status: 'Resolved',
+  },
+  {
+    id: '3',
+    patientName: 'Argie Antipalla',
+    incidentType: 'Medication',
+    dateTime: '12 Oct 2025 - 07:15 AM',
+    location: 'BUILDING 401',
+    status: 'Resolved',
+  },
+]
+
+// Mock user sessions
+export const mockCurrentUser = {
+  id: '1',
+  name: 'Dr. Ghenai',
+  email: 'doctor@clinic.com',
+  role: 'admin' as const,
+  avatar: 'GC',
+}
+
+export const mockStudentUser = {
+  id: '20230383',
+  name: 'Jashen Loberanes',
+  email: 'jashen.l@medical.com',
+  studentId: '20230383',
+  role: 'student' as const,
+}
